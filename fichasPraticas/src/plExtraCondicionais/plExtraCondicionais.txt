@@ -1,0 +1,60 @@
+# Prática Laboratorial Extra — Condicionais (Resumo)
+
+Esta ficha tem como objetivo consolidar o uso de **estruturas condicionais
+(`if` / `else`)**, a leitura de dados com **Scanner** e a tomada de decisões
+com base em valores introduzidos pelo utilizador.
+---
+
+## Exercício 1 — Maior ou menor de idade
+
+O programa lê a idade de uma pessoa e utiliza uma condição simples para verificar
+se o valor é maior ou igual a 18.
+Com base nessa verificação, é apresentada a mensagem correspondente a maior ou menor de idade.
+
+---
+
+## Exercício 2 — Cálculo do peso na Lua
+
+Neste exercício, o utilizador introduz o seu peso na Terra.
+O programa verifica se o valor é válido e calcula o peso na Lua através de uma fórmula simples,
+aplicando uma condição para evitar valores inválidos.
+
+---
+
+## Exercício 3 — Aplicação de desconto
+
+O programa lê o preço de um produto e verifica se este ultrapassa um determinado valor.
+Caso a condição seja verdadeira, é aplicado um desconto percentual; caso contrário, o preço
+mantém-se inalterado.
+
+---
+
+## Exercício 4 — Vogal ou consoante
+
+É lido um carácter introduzido pelo utilizador.
+O programa compara esse carácter com as vogais existentes e, através de uma condição composta,
+determina se se trata de uma vogal ou de uma consoante.
+
+---
+
+## Exercício 5 — Jogo de adivinhação com tentativas limitadas
+
+O programa define um número fixo e permite ao utilizador duas tentativas para o adivinhar.
+Após cada tentativa, é feita uma comparação que indica se o valor introduzido é maior, menor ou
+igual ao número misterioso, terminando o jogo quando as tentativas se esgotam.
+
+---
+
+## Exercício 6 — Verificação de ano bissexto
+
+Neste exercício, o utilizador introduz um ano.
+O programa utiliza uma condição baseada no cálculo do resto da divisão para determinar se o ano
+é bissexto ou não.
+
+---
+
+**Conclusão**
+A Prática Laboratorial Extra — Condicionais reforça o raciocínio lógico e a capacidade de decisão
+em programação, através da aplicação direta de estruturas condicionais. Estes exercícios são
+fundamentais para compreender como os programas reagem a diferentes situações e para desenvolver
+soluções corretas e controladas.

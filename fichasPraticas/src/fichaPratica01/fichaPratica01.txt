@@ -1,0 +1,86 @@
+# Ficha Prática 01 — Resumo
+
+A **Ficha Prática 01** introduz os **fundamentos da programação em Java** O foco está na compreensão
+variáveis, operações matemáticas simples e na interação com o utilizador através de input e output .
+
+---
+
+## Parte I — Operações básicas e cálculos simples
+
+### Exercício 1 — Soma de dois números
+
+O programa lê dois valores introduzidos pelo utilizador e calcula a sua soma.
+Este exercício trabalha a leitura de dados, o uso de variáveis e a apresentação de resultados no ecrã.
+
+### Exercício 2 — Operações aritméticas
+
+São lidos dois valores e utilizados como operandos para realizar soma, subtração, multiplicação e divisão.
+O objetivo é reforçar o uso de operadores aritméticos e a impressão de vários resultados.
+
+### Exercício 3 — Área e perímetro de um retângulo
+
+O utilizador introduz as dimensões de um retângulo.
+O programa calcula e apresenta a área e o perímetro, aplicando fórmulas matemáticas simples.
+
+### Exercício 4 — Área da circunferência
+
+É pedido ao utilizador o valor do raio.
+O programa calcula a área da circunferência, reforçando o uso de constantes e expressões matemáticas.
+
+---
+
+## Parte II — Cálculos compostos e manipulação de variáveis
+
+### Exercício 5 — Média aritmética e média ponderada
+
+São lidos três valores.
+O programa calcula a média aritmética simples e, de seguida, a média ponderada com pesos definidos,
+reforçando operações com percentagens.
+
+### Exercício 6 — Permutação de valores
+
+O programa lê dois valores inteiros, troca o conteúdo das variáveis e apresenta o resultado.
+O exercício estimula o raciocínio sobre atribuição de valores e reutilização de variáveis.
+
+### Exercício 7 — Total de compras com desconto
+
+São introduzidos os preços de três produtos.
+O programa calcula o valor total e aplica um desconto percentual, consolidando operações aritméticas
+e leitura múltipla de dados.
+
+### Exercício 8 — Duração de um álbum musical
+
+O programa lê a duração de cinco músicas em minutos e segundos.
+Os valores são convertidos e somados para apresentar a duração total do álbum no formato horas,
+minutos e segundos.
+
+---
+
+## Parte III — Aplicação prática de cálculos salariais
+
+### Exercício 9 — Cálculo de vencimento
+
+Este exercício simula o processamento salarial de um colaborador.
+São utilizados valores base, subsídios, descontos e impostos para calcular:
+
+* vencimento base,
+* subsídio de alimentação,
+* retenção de IRS,
+* contribuições para a Segurança Social,
+* valor líquido a receber.
+
+Este exercício integra vários conceitos trabalhados ao longo da ficha, exigindo atenção ao cálculo
+sequencial e à organização do código.
+
+---
+
+## Conclusão
+
+A Ficha Prática 01 estabelece os alicerces da programação em Java, trabalhando:
+
+* tipos de dados,
+* variáveis,
+* operadores aritméticos,
+* input e output,
+* cálculos simples e compostos.
+

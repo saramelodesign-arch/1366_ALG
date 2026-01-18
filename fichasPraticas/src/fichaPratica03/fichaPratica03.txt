@@ -1,0 +1,104 @@
+# Ficha Prática 3 — Ciclos (while / do-while)
+
+Esta ficha tem como objetivo consolidar o uso de **ciclos de repetição**, leitura de dados
+com **Scanner** e controlo de contadores. Todos os exercícios seguem uma lógica sequencial
+simples.
+
+---
+
+## 1. Imprimir números de 1 a 250
+
+O programa utiliza um ciclo `while` com um contador inicializado a 1.
+Enquanto o contador for menor ou igual a 250, o valor é impresso e incrementado.
+
+---
+
+## 2. Imprimir números pares de 1 a 400
+
+O ciclo começa em 2 e incrementa de 2 em 2.
+Desta forma, apenas números pares são impressos até ao limite de 400.
+
+---
+
+## 3. Imprimir números ímpares de 531 a 750
+
+O contador inicia em 531 (primeiro número ímpar do intervalo).
+O ciclo incrementa sempre 2 unidades, garantindo que apenas números ímpares são mostrados.
+
+---
+
+## 4. Ler um número e imprimir de 0 até esse número
+
+O utilizador introduz um número.
+Um ciclo `while` imprime todos os valores desde 0 até ao número lido, usando um contador crescente.
+
+---
+
+## 5. Imprimir uma mensagem várias vezes
+
+O programa lê um número inteiro e uma mensagem.
+A mensagem é impressa tantas vezes quanto o número indicado, utilizando um ciclo `while` e um contador.
+
+---
+
+## 6. Imprimir números num intervalo definido
+
+São lidos dois valores: início e fim.
+O ciclo começa no valor inicial e imprime todos os números até atingir o valor final.
+
+---
+
+## 7. Imprimir números de 1 a 100 e calcular o somatório
+
+O ciclo imprime os números de 1 a 100.
+Em simultâneo, cada valor é acumulado numa variável soma, que é apresentada no final.
+
+---
+
+## 8. Mostrar os 5 números anteriores e os 5 seguintes
+
+Após ler um número, o programa imprime os cinco valores anteriores e os cinco seguintes.
+O número introduzido não é incluído na listagem.
+
+---
+
+## 9. Calcular a média de números até ser introduzido -1
+
+Os números são lidos num ciclo `do-while`.
+A leitura termina quando o utilizador introduz -1.
+O programa calcula e mostra a média dos valores válidos.
+
+---
+
+## 10. Imprimir números pares até um valor indicado
+
+O utilizador introduz um número limite.
+O programa imprime todos os números pares desde 2 até esse valor.
+
+---
+
+## 11. Imprimir números com incremento definido pelo utilizador
+
+São lidos dois valores: limite e salto.
+O ciclo começa em 0 e incrementa pelo valor do salto até atingir o limite.
+
+---
+
+## 12. Contar números em intervalos até ser introduzido um valor negativo
+
+O programa lê números até surgir um valor negativo.
+Cada número é contabilizado num dos intervalos definidos (0–25, 26–50, 51–75, 76–100).
+
+---
+
+## 13. Mostrar múltiplos de 5 num intervalo
+
+O utilizador define um intervalo de início e fim.
+O programa percorre o intervalo e imprime apenas os números múltiplos de 5.
+
+---
+
+**Conclusão:**
+A Ficha Prática 3 reforça o domínio dos ciclos `while` e `do-while`, o uso correto de contadores,
+condições lógicas e leitura de dados. Estes exercícios são fundamentais para criar raciocínio
+algorítmico sólido.

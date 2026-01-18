@@ -1,0 +1,54 @@
+# Ficha Prática 04 — Resumo
+
+A Ficha Prática 04 tem como objetivo aprofundar o uso de **ciclos de repetição**, **menus**,
+**condicionais** e **controlo do fluxo do programa**, combinando vários conceitos já estudados
+anteriormente. Nesta ficha, o foco principal é criar programas interativos, que repetem ações
+com base em escolhas do utilizador.
+
+---
+
+## Exercício 1 — Calculadora com repetição
+
+Este exercício utiliza um ciclo `do-while` para permitir ao utilizador executar várias operações
+matemáticas seguidas.
+São lidos dois números e uma operação aritmética, e o resultado é calculado com recurso a
+estruturas condicionais. O ciclo repete enquanto o utilizador indicar que deseja continuar.
+
+---
+
+## Exercício 2 — Menu de opções
+
+Aqui é implementado um menu simples com várias opções numeradas.
+O programa utiliza um ciclo para apresentar o menu repetidamente e estruturas condicionais para
+identificar e executar a opção escolhida, terminando apenas quando o utilizador seleciona a opção de saída.
+
+---
+
+## Exercício 3 — Jogo de adivinhação
+
+Neste exercício, um jogador define um número secreto e outro tenta adivinhá-lo.
+O programa compara cada tentativa com o número secreto e fornece indicações (“maior” ou “menor”),
+repetindo o processo até o valor correto ser encontrado. Também é feita a contagem do número de tentativas.
+
+---
+
+## Exercício 4 — Verificação de número primo
+
+O objetivo é determinar se um número introduzido pelo utilizador é primo.
+O programa percorre todos os possíveis divisores do número e conta quantas divisões exatas existem.
+No final, usa uma condição para decidir se o número é primo ou não.
+
+---
+
+## Conclusão
+
+A Ficha Prática 04 consolida competências fundamentais em Algoritmia e Programação, nomeadamente:
+
+* utilização de ciclos `while` e `do-while`;
+* construção de menus interativos;
+* aplicação de estruturas condicionais;
+* controlo de repetição e término de programas;
+* resolução de problemas passo a passo com lógica estruturada.
+
+Estes exercícios são essenciais para ganhar autonomia na escrita de programas mais completos e
+interativos, servindo de base para trabalhos práticos e avaliações futuras.

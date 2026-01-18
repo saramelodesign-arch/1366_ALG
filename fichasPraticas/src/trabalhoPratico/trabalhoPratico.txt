@@ -1,0 +1,114 @@
+# Trabalho Prático — Algoritmia e Programação (Resumo)
+
+Este trabalho prático tem como objetivo integrar e aplicar, de forma consistente, os principais
+conceitos estudados ao longo da unidade de **Algoritmia e Programação**.
+O programa desenvolvido simula a gestão de produtos e stock em **duas lojas**, permitindo ao
+utilizador interagir através de um sistema de **login**, **menus** e **operações de controlo de
+stock**.
+
+---
+
+## Estrutura geral do programa
+
+O programa está organizado num único ficheiro Java, contendo:
+
+* declaração de dados fixos (produtos, preços, categorias e logins);
+* utilização de arrays e matrizes para armazenar o stock das lojas;
+* um ciclo principal que controla o funcionamento global do programa;
+* um menu interativo com várias opções de gestão.
+
+Toda a lógica é implementada de forma sequencial e clara, com comentários simples e informativos.
+
+---
+
+## Funcionalidades implementadas
+
+### Login de utilizador
+
+O programa inicia com um sistema de autenticação simples, onde o utilizador introduz um username e
+uma password.
+Consoante as credenciais, o acesso é associado à Loja 1 ou à Loja 2. Caso o login esteja incorreto,
+o acesso é recusado.
+
+---
+
+### Consulta de stock
+
+Permite visualizar todos os produtos disponíveis na loja atual, mostrando:
+
+* código do produto,
+* nome,
+* preço,
+* categoria,
+* quantidade em stock.
+
+---
+
+### Aquisição de produtos
+
+O utilizador pode adicionar unidades de um produto ao stock da loja onde está autenticado.
+O stock é atualizado com base no código do produto e na quantidade introduzida.
+
+---
+
+### Venda de produtos
+
+Esta funcionalidade permite reduzir o stock de um produto.
+O programa valida se existe quantidade suficiente antes de efetuar a venda, evitando valores
+negativos de stock.
+
+---
+
+### Transferência de stock entre lojas
+
+É possível transferir produtos de uma loja para a outra.
+O programa verifica se a loja de origem tem stock suficiente antes de realizar a transferência.
+
+---
+
+### Cálculo do valor total de uma loja
+
+O programa calcula o valor total do stock da loja atual, multiplicando a quantidade de cada
+produto pelo respetivo preço.
+
+---
+
+### Cálculo do valor total das duas lojas
+
+É calculado o valor global do stock existente nas duas lojas, somando o valor de todos os
+produtos em ambas.
+
+---
+
+### Comparação entre lojas
+
+O programa determina qual das duas lojas possui maior valor total de stock, ou se ambas têm o mesmo valor.
+
+---
+
+### Logout e encerramento
+
+O utilizador pode terminar a sessão atual e voltar ao ecrã de login.
+O programa permite ainda o encerramento completo através de uma opção específica.
+
+---
+
+## Conceitos aplicados
+
+Ao longo do trabalho prático são aplicados:
+
+* leitura de dados com `Scanner`;
+* estruturas condicionais (`if`, `else`, `switch`);
+* ciclos de repetição (`while`);
+* arrays e matrizes;
+* operadores aritméticos e relacionais;
+* organização lógica do código e controlo de fluxo.
+
+---
+
+## Conclusão
+
+Este trabalho prático demonstra a capacidade de aplicar os conceitos fundamentais de Algoritmia e
+Programação na construção de um programa funcional, interativo e organizado.
+
+

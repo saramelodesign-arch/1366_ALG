@@ -1,0 +1,133 @@
+# Ficha Prática 02 — Estruturas de Controlo e Condicionais (Resumo)
+
+A **Ficha Prática 02** tem como principal objetivo o treino das **estruturas condicionais**
+em Java, permitindo ao aluno tomar decisões com base em valores introduzidos pelo utilizador.
+Ao longo dos exercícios são utilizados apenas conceitos fundamentais de Algoritmia e Programação,
+como leitura de dados, operadores relacionais e estruturas `if / else`.
+
+---
+
+## Exercício 1 — Maior de dois números
+
+O programa lê dois números inteiros e compara-os para determinar qual é o maior.
+Este exercício introduz a comparação direta entre valores utilizando uma condição simples.
+
+---
+
+## Exercício 2 — Cálculo de imposto com duas taxas
+
+É lido um salário anual e aplicado um cálculo de imposto com base em duas possibilidades de taxa.
+O objetivo é praticar decisões condicionais com base em intervalos de valores.
+
+---
+
+## Exercício 3 — Cálculo de imposto com múltiplas taxas
+
+O programa expande o exercício anterior, introduzindo vários escalões de imposto.
+São utilizadas condições encadeadas para aplicar a percentagem correta de acordo com o salário introduzido.
+
+---
+
+## Exercício 4 — Pontuação na Fórmula 1
+
+O utilizador introduz a posição final de um piloto numa corrida.
+O programa atribui a pontuação correspondente consoante o lugar obtido ou indica que não houve pontos atribuídos.
+
+---
+
+## Exercício 5 — Ordenação de dois valores (menor para maior)
+
+São lidos dois valores numéricos e apresentados por ordem crescente.
+Este exercício reforça a comparação entre valores e a organização da saída.
+
+---
+
+## Exercício 6 — Ordenação de dois valores (maior para menor)
+
+Semelhante ao exercício anterior, mas com apresentação por ordem decrescente.
+Ajuda a consolidar a lógica inversa de comparação.
+
+---
+
+## Exercício 7 — Verificação de número par ou ímpar
+
+O programa lê um número inteiro e utiliza o operador módulo para verificar se o número é par ou ímpar.
+Este exercício introduz uma verificação lógica muito comum em programação.
+
+---
+
+## Exercício 8 — Média ponderada e aprovação
+
+São lidas três notas de um aluno e calculada a média final ponderada.
+Com base no resultado, o programa indica se o aluno está aprovado ou reprovado.
+
+---
+
+## Exercício 9 — Menor de três números
+
+O programa lê três números inteiros e determina qual é o menor.
+Este exercício reforça o uso de comparações múltiplas e condições encadeadas.
+
+---
+
+## Exercício 10 — Calculadora simples
+
+O utilizador introduz dois números reais e escolhe a operação aritmética a realizar.
+O programa executa a operação correspondente ou apresenta uma mensagem de erro caso a opção seja inválida.
+
+---
+
+## Exercício 11 — Validação de operação bancária
+
+São lidos o saldo de uma conta e um valor a creditar ou debitar.
+O programa verifica se a operação é válida e apresenta o saldo final ou uma mensagem de erro.
+
+---
+
+## Exercício 12 — Menu de opções
+
+É implementado um menu simples com várias opções numeradas.
+O programa identifica a opção escolhida e valida entradas inválidas.
+
+---
+
+## Exercício 13 — Conversão de horário (24h para 12h)
+
+O utilizador introduz um horário no formato de 24 horas.
+O programa converte e apresenta o horário no formato de 12 horas com indicação AM ou PM.
+
+---
+
+## Exercício 14 — Ordenação crescente de três números
+
+São lidos três valores e apresentados por ordem crescente.
+O exercício reforça a comparação múltipla e a organização lógica dos dados.
+
+---
+
+## Exercício 15 — Ordenação crescente ou decrescente
+
+O utilizador escolhe se pretende ver os números por ordem crescente ou decrescente.
+O programa aplica a ordenação de acordo com a opção escolhida.
+
+---
+
+## Exercício 16 — Decomposição de um valor em notas
+
+É lido um valor em euros (múltiplo de 5) e calculada a menor quantidade possível de notas.
+Este exercício combina condicionais com operações aritméticas sucessivas.
+
+---
+
+## Exercício 17 — Crédito especial bancário
+
+O programa lê o saldo médio de um cliente e calcula o valor de crédito a atribuir com base em
+intervalos definidos.
+Consolida a aplicação de escalões e percentagens utilizando condições encadeadas.
+
+---
+
+## Conclusão
+
+A Ficha Prática 02 é essencial para o domínio das **estruturas condicionais**, permitindo desenvolver
+raciocínio lógico, capacidade de decisão e validação de dados.

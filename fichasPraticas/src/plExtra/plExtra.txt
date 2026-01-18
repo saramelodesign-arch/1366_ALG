@@ -1,0 +1,94 @@
+# Prática Laboratorial Extra — Ciclos (Resumo)
+
+Esta ficha tem como principal objetivo reforçar o domínio dos **ciclos de repetição**,
+em especial o ciclo `for`, através de exercícios progressivos que trabalham contagem,
+condições, cálculos e padrões visuais.
+---
+
+## Exercício 1 — Impressão sequencial
+
+O programa utiliza um ciclo `for` simples para imprimir números de 1 até 500.
+Este exercício consolida a estrutura básica do ciclo `for` e o controlo de um contador.
+
+---
+
+## Exercício 2 — Múltiplos de um número
+
+Neste exercício, o ciclo percorre um intervalo de valores e, através de uma condição,
+imprime apenas os números múltiplos de 3.
+É reforçado o uso do operador módulo (`%`) em conjunto com ciclos.
+
+---
+
+## Exercício 3 — Tabuadas
+
+São utilizados ciclos `for` aninhados para gerar as tabuadas de 1 a 10.
+O ciclo exterior controla a tabuada e o ciclo interior controla as multiplicações,
+permitindo compreender a lógica de ciclos dentro de ciclos.
+
+---
+
+## Exercício 4 — Padrões com caracteres e números
+
+Este exercício reúne vários padrões diferentes num único programa.
+São usados ciclos `for` aninhados para criar:
+
+* padrões crescentes e decrescentes com o caractere `*`;
+* padrões numéricos crescentes;
+* padrões numéricos com repetição;
+* padrões numéricos decrescentes.
+
+O objetivo é treinar o raciocínio visual e a relação entre linhas e colunas em ciclos aninhados.
+
+---
+
+## Exercício 5 — Padrões numéricos consolidados
+
+De forma semelhante ao exercício anterior, este exercício apresenta vários padrões numéricos no
+mesmo ficheiro.
+Cada padrão explora uma variação diferente do ciclo `for`, reforçando a noção de controlo do
+contador e da repetição organizada.
+
+---
+
+## Exercício 6 — Maior e menor número
+
+O programa lê números até que seja introduzido o valor 0.
+Durante a leitura, compara os valores introduzidos para determinar o maior e o menor número.
+
+---
+
+## Exercício 7 — Contagem de positivos e negativos
+
+Os números são lidos até surgir o valor 0.
+O programa conta quantos valores positivos e negativos foram introduzidos, utilizando condicionais
+dentro de um ciclo.
+
+---
+
+## Exercício 8 — Cálculo de potência
+
+Este exercício calcula uma potência através de multiplicações sucessivas, usando um ciclo `for`.
+Reforça a ideia de repetição controlada para substituir operações matemáticas complexas.
+
+---
+
+## Exercício 9 — Soma dos dígitos de um número
+
+O programa separa os dígitos de um número inteiro utilizando divisões sucessivas.
+Cada dígito é somado, exercitando operações aritméticas combinadas com ciclos.
+
+---
+
+## Exercício 10 — Inversão de um número
+
+Neste exercício, os dígitos de um número são invertidos recorrendo a operações matemáticas
+e a um ciclo `while`.
+É reforçado o raciocínio sequencial e a manipulação de números inteiros.
+
+---
+
+**Conclusão**
+A Prática Laboratorial Extra permite consolidar o uso de ciclos, operadores aritméticos e
+condicionais, desenvolvendo o pensamento lógico e a capacidade de resolver problemas passo
+a passo.
